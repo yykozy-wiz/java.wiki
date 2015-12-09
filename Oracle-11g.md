@@ -3,7 +3,7 @@
 ### 2. ユーザ作成
 ```
 sqlplus system/password1!
-create tablespace hoge datafile=c:\data\hoge.dbf size 100m autoextend on;
+create tablespace hoge datafile 'c:\data\hoge.dbf' size 100m autoextend on;
 create user hoge identified by hoge default tablespace hoge temporary tablespace temp;
 ```
 
