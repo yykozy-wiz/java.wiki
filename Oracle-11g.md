@@ -5,6 +5,8 @@
 sqlplus system/password1!
 create tablespace hoge datafile 'c:\data\hoge.dbf' size 100m autoextend on;
 create user hoge identified by hoge default tablespace hoge temporary tablespace temp;
+grant create session to hoge;
+grant dba to hoge;
 ```
 
 ### 3. データインポート
