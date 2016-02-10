@@ -1,5 +1,5 @@
 ### 1. windows7 64bitにoracle11gインストール
-
+```
 oracleインストール
 oracle11g R2(互換性テストモードで)
 
@@ -41,7 +41,7 @@ SNMP                      OFF
 
 引けたらインポート
 
-
+```
 ### 2. ユーザ作成
 ```
 sqlplus system/password1!
